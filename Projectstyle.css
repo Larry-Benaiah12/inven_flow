@@ -210,7 +210,7 @@ body {
     height: 250px;
     margin: 10px auto 15px;
     background: linear-gradient(135deg, #00c6ff, #0072ff);
-    background-image: url(image.jpeg);
+    /* background-image: url(image.jpeg); */
     border-radius: 18px;
     display: flex;
     align-items: center;
